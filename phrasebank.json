@@ -1,0 +1,22 @@
+{
+  "addition": [
+    "In addition, {S}",
+    "Furthermore, {S}",
+    "Moreover, {S}"
+  ],
+  "contrast": [
+    "However, {S}",
+    "Nevertheless, {S}",
+    "Nonetheless, {S}"
+  ],
+  "cause_effect": [
+    "As a result, {S}",
+    "Therefore, {S}",
+    "Consequently, {S}"
+  ],
+  "emphasis": [
+    "Importantly, {S}",
+    "It is noteworthy that {S}",
+    "Significantly, {S}"
+  ]
+}

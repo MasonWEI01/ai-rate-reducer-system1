@@ -1,0 +1,6 @@
+Flask==3.0.0
+spacy>=3.7.2
+nltk>=3.8.1
+language_tool_python>=2.7.1
+wordfreq>=3.0.3
+gunicorn

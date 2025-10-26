@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI rate reducer system-1</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI rate reducer system-1</h1>
+    <p>Rule-based NLP rewriting to reduce AI detection while preserving academic meaning.</p>
+  </header>
+
+  <main>
+    <section class="input">
+      <label for="inputText">Input English Text</label>
+      <textarea id="inputText" placeholder="Paste your academic text here..." rows="12"></textarea>
+      <div class="actions">
+        <button id="processBtn">Process</button>
+                <span id="status"></span>
+      </div>
+    </section>
+
+    <section class="output">
+      <h2>Rewritten Text</h2>
+      <textarea id="outputText" rows="12" readonly></textarea>
+      <div class="actions">
+        <button id="copyBtn">Copy</button>
+      </div>
+    </section>
+
+    <section class="report">
+      <h2>Metrics Report</h2>
+      <div id="report"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>Powered by spaCy + NLTK + WordNet + LanguageTool (rule-based). No LLMs.</small>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
